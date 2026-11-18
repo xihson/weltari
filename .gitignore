@@ -35,3 +35,7 @@ Thumbs.db
 
 # m3-plugin-proof scratch plugin (authored + removed by the script; never committed)
 plugins/proof-dropin/
+
+# docs/design-review/ holds the working copies of the design documents and stays local;
+# docs/design-history/ is the public copy, made so that no API keys or credentials are uploaded.
+/docs/design-review/
